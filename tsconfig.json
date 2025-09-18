@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "strictNullChecks": true,
+    "noUncheckedIndexedAccess": true,
+    "types": [
+      "nativewind/types"
+    ],
+    "jsx": "react-jsx"
+  },
+  "extends": "./tsconfig.base.json"
+}

@@ -1,0 +1,20 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "app/*": [
+        "./packages/app/*"
+      ],
+      "packages": [
+        "packages/src/index.ts"
+      ],
+      "ui": [
+        "packages/ui/src/index.ts"
+      ],
+      "ui/*": [
+        "packages/app/ui/*"
+      ]
+    }
+  }
+}

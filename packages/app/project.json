@@ -1,0 +1,9 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "app",
+  "projectType": "library",
+  "root": "packages/app",
+  "sourceRoot": "packages/app",
+  "tags": ["scope:shared", "type:ui"],
+  "targets": {}
+}
