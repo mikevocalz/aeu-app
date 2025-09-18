@@ -3,12 +3,7 @@
   "plugins": [
     "@nx/expo",
     "@nx/next",
-    {
-      "plugin": "@nx/eslint/plugin",
-      "options": {
-        "targetName": "lint"
-      }
-    },
+    { "plugin": "@nx/eslint/plugin", "options": { "targetName": "lint" } },
     {
       "plugin": "@nx/react/router-plugin",
       "options": {
@@ -37,37 +32,18 @@
   ],
   "targetDefaults": {
     "build": {
-      "dependsOn": [
-        "^build"
-      ],
-      "outputs": [
-        "{projectRoot}/.next/**",
-        "!{projectRoot}/.next/cache/**"
-      ],
+      "dependsOn": ["^build"],
+      "outputs": ["{projectRoot}/.next/**", "!{projectRoot}/.next/cache/**"],
       "cache": true
     },
-    "dev": {
-      "cache": false
-    },
-    "start": {
-      "cache": false
-    },
+    "dev": { "cache": false },
+    "start": { "cache": false },
     "@nx/js:tsc": {
       "cache": true,
-      "dependsOn": [
-        "^build"
-      ],
-      "inputs": [
-        "default",
-        "^default"
-      ]
+      "dependsOn": ["^build"],
+      "inputs": ["default", "^default"]
     }
   },
-  "generators": {
-    "@nx/react": {
-      "library": {
-        "unitTestRunner": "none"
-      }
-    }
-  }
+  "generators": { "@nx/react": { "library": { "unitTestRunner": "none" } } },
+  "nxCloudId": "68cb6099fbf0e9a183e3fec5"
 }
